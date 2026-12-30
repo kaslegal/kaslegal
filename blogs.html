@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | KAS Legal</title>
+  <meta name="description" content="Insights and updates from KAS Legal.">
+  <link rel="canonical" href="https://www.kaslegal.in/blogs.html">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = {theme:{extend:{colors:{brand:{gold:'#cba153',black:'#1a1a1a',light:'#f8f7f4'}},fontFamily:{sans:['Inter','sans-serif'],serif:['Playfair Display','serif']}}}};</script>
+  </head>
+  <body class="bg-brand-light text-gray-900 font-sans">
+  <header class="bg-brand-black text-white">
+  <nav class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between gap-4">
+  <a href="index.html" class="font-serif font-bold text-xl">KAS LEGAL</a>
+  <a href="index.html#blog" class="text-sm text-brand-gold hover:text-white">Back to Home</a>
+  </nav>
+  </header>
+  <main class="max-w-7xl mx-auto px-6 py-16">
+  <div class="text-center mb-14"><p class="text-brand-gold text-sm font-bold tracking-widest uppercase mb-3">Insights &amp; Updates</p><h1 class="text-4xl font-serif font-bold">Blog</h1></div>
+  <p id="status" class="text-center" role="status">Loading blogs...</p>
+  <div id="posts" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+  <noscript><p class="text-center">Please enable JavaScript to view the blog list. <a href="index.html#blog">Return to the homepage</a>.</p></noscript>
+  </main>
+  <script>
+  fetch('index.html').then(response => { if (!response.ok) throw new Error(); return response.text(); }).then(html => { const source = new DOMParser().parseFromString(html, 'text/html'); const posts = source.querySelectorAll('#blog .grid > article'); if (!posts.length) throw new Error(); const grid = document.getElementById('posts'); posts.forEach(post => grid.appendChild(post)); document.getElementById('status').hidden = true; }).catch(() => { document.getElementById('status').innerHTML = 'Unable to load the blog list. <a href="index.html#blog">Return to the homepage</a>.'; });
+</script>
+</body>
+</html>
