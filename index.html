@@ -129,16 +129,27 @@
             </div>
         </div>
 
+      <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-brand-gold hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-brand-black border-t border-brand-gray absolute w-full">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">Home</a>
-                <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">About Us</a>
-                <a href="#expertise" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">Expertise</a>
-                <a href="#team" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">Team</a>
-                <a href="#publication" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">Publications</a>
-                <a href="#blog" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-brand-gold hover:bg-brand-gray rounded-md">Blog</a>
-                <a href="#contact" class="block px-3 py-2 text-base font-medium text-brand-gold hover:text-brand-black hover:bg-brand-gold rounded-md mt-4">Contact Us</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-black/98 border border-brand-gold/30 rounded-sm shadow-2xl absolute right-4 top-20 w-64 z-50">
+            <div class="py-2 divide-y divide-brand-gray/60">
+                <a href="#home" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">Home</a>
+                <a href="#about" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">About Us</a>
+                <a href="#expertise" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">Expertise</a>
+                <a href="#publications" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">Publications</a>
+                <a href="#blog" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">Blog</a>
+                <a href="#team" class="block px-5 py-3 text-sm font-medium text-gray-200 hover:text-brand-gold hover:bg-brand-gray/50 transition-colors">Team</a>
+                <div class="p-3">
+                    <a href="#contact" class="block w-full text-center px-4 py-2.5 text-sm font-semibold text-brand-black bg-brand-gold hover:bg-brand-goldDark rounded-sm transition-colors">Contact Us</a>
+                </div>
             </div>
         </div>
     </nav>
