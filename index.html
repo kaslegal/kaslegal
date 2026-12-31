@@ -660,10 +660,10 @@
             </div>
         </div>
     </section>
-    <script>
-
+   <script>
         // Set current year
-        document.getElementById('year').textContent = new Date().getFullYear();
+        const yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
 
         // Mobile Menu Toggle
         const btn = document.getElementById('mobile-menu-btn');
